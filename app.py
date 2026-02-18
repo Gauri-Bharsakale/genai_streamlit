@@ -18,7 +18,7 @@ st.bar_chart(df)
 
 # sidebar, image & video
 st.sidebar.title("Navigation")
-st.image(r"C:\Users\Gauri\Downloads\csd09\csd09\jpg.avif",caption="Ladakh")
+st.image(r"jpg.avif",caption="Ladakh")
 st.video("https://youtu.be/qCcLus0yNSg?si=YoqTj0SmHNqmFEvm")
 
 # upload csv file
