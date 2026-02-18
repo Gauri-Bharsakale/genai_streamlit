@@ -1,0 +1,51 @@
+ID,Name,Age,City,Score
+1,John,23,New York,78
+2,Emma,25,Los Angeles,85
+3,Liam,22,Chicago,69
+4,Olivia,24,Houston,92
+5,Noah,26,Phoenix,74
+6,Ava,21,Philadelphia,88
+7,William,27,San Antonio,81
+8,Sophia,23,San Diego,90
+9,James,24,Dallas,73
+10,Isabella,22,San Jose,95
+11,Benjamin,25,Austin,68
+12,Mia,23,Jacksonville,84
+13,Lucas,26,Fort Worth,77
+14,Charlotte,24,Columbus,91
+15,Henry,22,Indianapolis,70
+16,Amelia,25,Charlotte,89
+17,Alexander,23,San Francisco,76
+18,Harper,21,Seattle,94
+19,Michael,27,Denver,72
+20,Evelyn,24,Washington,86
+21,Daniel,22,Boston,79
+22,Abigail,23,El Paso,93
+23,Matthew,26,Detroit,67
+24,Emily,24,Nashville,88
+25,Joseph,25,Portland,75
+26,Elizabeth,22,Memphis,90
+27,David,23,Oklahoma City,82
+28,Sofia,21,Las Vegas,96
+29,Samuel,27,Louisville,71
+30,Avery,24,Baltimore,87
+31,Christopher,26,Milwaukee,74
+32,Ella,22,Albuquerque,92
+33,Andrew,23,Tucson,78
+34,Scarlett,25,Fresno,85
+35,Joshua,24,Sacramento,69
+36,Grace,21,Kansas City,91
+37,Anthony,26,Long Beach,73
+38,Chloe,23,Mesa,89
+39,Isaac,22,Atlanta,80
+40,Victoria,24,Colorado Springs,94
+41,Gabriel,25,Raleigh,77
+42,Riley,23,Omaha,83
+43,Julian,21,Miami,95
+44,Aria,26,Oakland,72
+45,Leo,24,Minneapolis,88
+46,Lily,22,Tulsa,76
+47,Jack,27,Arlington,84
+48,Zoey,23,Tampa,90
+49,Owen,25,New Orleans,81
+50,Hannah,24,Wichita,93

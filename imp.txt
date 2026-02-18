@@ -1,0 +1,53 @@
+1. 1940-50(foundation era) : can machine think?
+   key idea - AI begins as a research field.
+
+2. 1950-60(early symbolic AI)
+   key idea - intelligence through rules and logic
+   machines tried to mimic human reasoning using logic
+
+3. 1960-70(first AI winter : downfall)
+   key issues - over promiser, under deliverer
+   AI research slowed downfall
+
+4. 1980s : expert systems boom
+   key idea - encode human expert knowledge
+   commercial success received by AI
+
+5. 1990s(second AI winter)
+   key issues - expert systems were expensive & hard to maintain
+   fundings were down
+   AI enthusiasm reduced
+
+6. 1990-2000 : machine learning revolution
+   key idea - let machines learn from data
+   rise of statistical models
+   shift from rule based -> data driven AI
+
+7. 2000-2015 : big data & deep learning era
+   key idea - deep neural network
+   deep learning becomes dominant
+
+8. 2015-2020 : AI goes mainstream
+   AI becomes part of daily life (virtual assistance, healthcare, finance, sales, e-commerce, self-driving cars)
+
+9. 2020-present : generative AI era
+   key idea/shift - AI creates content
+   LLM, GPT models, AI image generation
+   move from prediction to creation
+
+10. 2023-26 : current focus
+    multimodal AI(text, audio, video generation)
+    autonomous systems
+    responsible & ethical AI
+    AI regulation & governance
+    enterprise AI integration
+
+
+steps
+where ollama -> copy path -> windows+r -> sysdm.cpl -> env variables -> system var 
+llm install : ollama pull gemma2:2b 
+ollama run gemma2:2b
+python -m venv genai_streamlit
+genai_streamlit\scripts\activate
+requirements
+app.py
